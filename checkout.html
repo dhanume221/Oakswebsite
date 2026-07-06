@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | Oaks Residency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="logo">OAKS <span>RESIDENCY</span></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+      <a href="checkout.html" class="nav-btn">Checkout</a>
+    </nav>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<section class="page-hero page-hero-small">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content reveal">
+    <p class="hero-sub">SECURE PAYMENT</p>
+    <h1>Checkout & Confirm Your Stay</h1>
+    <p>Enter your payment details securely to complete your booking with Oaks Residency.</p>
+    <a href="#checkoutSection" class="btn-primary">Pay Now</a>
+  </div>
+</section>
+
+<section class="checkout" id="checkoutSection">
+  <div class="container checkout-flex">
+    <div class="checkout-summary reveal-left">
+      <p class="section-tag">Booking Summary</p>
+      <h2>Your Reservation</h2>
+      <div class="summary-card">
+        <div class="summary-row"><span>Room</span><strong id="summaryRoom">Executive Suite</strong></div>
+        <div class="summary-row"><span>Check-in</span><strong id="summaryCheckIn">2026-08-01</strong></div>
+        <div class="summary-row"><span>Check-out</span><strong id="summaryCheckOut">2026-08-04</strong></div>
+        <div class="summary-row"><span>Guests</span><strong id="summaryGuests">2</strong></div>
+        <div class="summary-row total"><span>Total</span><strong id="summaryTotal">$660</strong></div>
+      </div>
+      <p class="summary-note">We use industry-standard encryption for all payment details. Your booking is protected and confirmed instantly once payment succeeds.</p>
+    </div>
+    <form class="checkout-form reveal-right" id="checkoutForm">
+      <p class="section-tag">Payment Details</p>
+      <h2>Secure Checkout</h2>
+      <div class="form-row">
+        <input name="cardName" type="text" placeholder="Name on Card" required>
+      </div>
+      <div class="form-row">
+        <input name="cardNumber" type="text" placeholder="Card Number" maxlength="19" required>
+      </div>
+      <div class="form-row split-row">
+        <input name="expiry" type="text" placeholder="MM / YY" required>
+        <input name="cvc" type="text" placeholder="CVC" maxlength="4" required>
+      </div>
+      <div class="form-row">
+        <input name="country" type="text" placeholder="Country" required>
+      </div>
+      <button type="submit" class="btn-primary full">Confirm Payment</button>
+      <p class="form-success" id="paymentSuccess">✅ Payment complete! Your Oaks Residency booking is confirmed.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>OAKS <span>RESIDENCY</span></h3>
+      <p>Luxury redefined. Comfort perfected.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>123 Palm Avenue, Dubai, UAE</p>
+      <p>+971 4 123 4567</p>
+      <p>info@oaksresidency.com</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking</a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 Oaks Residency. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
